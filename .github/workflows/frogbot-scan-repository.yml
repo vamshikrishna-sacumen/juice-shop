@@ -1,0 +1,8 @@
+on:
+  workflow_dispatch:
+  push:
+    branches: [ master ]
+jobs:
+  scan-repository:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30           # stop a hang after 30 min, not 6 h
